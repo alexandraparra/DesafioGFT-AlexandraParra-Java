@@ -1,0 +1,12 @@
+Estou desenvolvendo um programa simples que deve somar dois números digitados pelo usuário. Porém, ao rodar o código, em vez de fazer a soma corretamente, o programa está apenas concatenando os números como texto.
+
+Por exemplo:
+
+Entrada: 5 e 7
+
+Saída esperada: 12
+
+Saída atual: 57
+
+Poderia me explicar por que isso está acontecendo e como corrigir o problema?
+Explique de forma simples e, no final, gere o código corrigido em Java 21, mostrando como ler dois números do usuário, somar corretamente e exibir o resultado.
